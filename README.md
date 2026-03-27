@@ -36,6 +36,10 @@ netlura-main/
 - CSS3
 - Vanilla JavaScript (ES Modules)
 
+## Live Demo
+
+https://rodrigomvs123.github.io/ImersaoFrontEndComIA/
+
 ## How to Run
 
 Just open `index.html` in your browser — no build step needed.
